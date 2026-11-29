@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `91657130…`: 74 more strengthened Integration variants are proved
+  (12 of them over ℂ as well) with hand-written proofs, and 1.2.1.3 #32 gains a
+  complex proof (196 strengthened variants remain unproved); 3015 rules, 1096
+  proved over ℝ and 568 over ℂ.
 - Report `8d7669a9…`: 26 more strengthened Integration variants are proved
   (5 of them over ℂ as well) and 12 rules gain a complex proof (270 strengthened
   variants remain unproved); 3015 rules, 1022 proved over ℝ and 555 over ℂ.
