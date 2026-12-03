@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `bd418408…`: 24 proofs and 252 counterexamples are added to existing
+  Integration rules (RUBI 4.1.12 #83, #84, 1.1.4.1 #11, 4.5.1.2 #80 and 4.1.2.2
+  #3 are refuted over ℝ) and 15 strengthened variants are proved; 3036 rules,
+  1314 proved over ℝ and 595 over ℂ (300 certified).
 - Report `572c4db9…`: seven strengthened variants false as distributed are
   corrected and proved, RUBI 6.1.12 #37 and #38 are proved over ℝ and six more
   6.1.12 rules refuted with proved variants; 3021 rules, 1280 proved over ℝ and
