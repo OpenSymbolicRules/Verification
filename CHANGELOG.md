@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `9ee8869f…`: the Integration entries still unproved over ℝ with a
+  reviewed mapping are settled (61 proofs over ℝ, 15 of them vacuous, 4 over
+  ℂ, counterexamples for the others) and 15 more strengthened variants are
+  proved; 3051 rules, 1388 proved over ℝ (2 unproved) and 604 over ℂ (309
+  certified).
 - Report `bd418408…`: 24 proofs and 252 counterexamples are added to existing
   Integration rules (RUBI 4.1.12 #83, #84, 1.1.4.1 #11, 4.5.1.2 #80 and 4.1.2.2
   #3 are refuted over ℝ) and 15 strengthened variants are proved; 3036 rules,
