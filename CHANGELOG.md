@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `d6b812c5…`: 14 corrected variants (Specification V1-R-005g) of
+  refuted Integration rules, proved over ℝ (4.7.9 #79 over ℂ as well); 4049
+  rules, 1761 proved over ℝ (none unproved), 709 over ℂ (414 certified).
 - Report `f96b2f1c…`: 16 descendants of strengthened variants refuted over ℂ
   (a further appended condition, proved over ℂ and over ℝ from the parent's
   proof); 4035 rules, 1747 proved over ℝ (none unproved), 708 over ℂ (413
