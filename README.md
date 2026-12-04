@@ -838,7 +838,7 @@ Requirements: [elan](https://github.com/leanprover/elan),
 ```bash
 git clone https://github.com/OpenSymbolicRules/Lean
 # check out the commit whose scripts/source-digest.sh output matches the report
-just recheck ../Lean reports/c2ef2c9e0248019f0f3a45f95393ec211d40a51456b2045590598afdb7d143a8
+just recheck ../Lean reports/acb38ebe52685c8232339043139dd08fefbb2e8bb660f03a3dbb46b5616b7426
 ```
 
 The script stops at the first mismatch: source digest, kernel replay, axiom
