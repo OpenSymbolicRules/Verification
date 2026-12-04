@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `1b11519a…`: 35 more Integration rules of the RUBI 4.17.3.0 release
+  (25 source rules, 9 proved over ℝ, 4 of them vacuously, and 16 refuted, and
+  10 strengthened variants); 3551 rules, 1731 proved over ℝ (none unproved) and
+  692 over ℂ (397 certified).
 - Report `8d4454a5…`: 157 more Integration rules of the RUBI 4.17.3.0 release
   (111 source rules, 56 proved over ℝ and 55 refuted, and 46 strengthened
   variants); 3516 rules, 1712 proved over ℝ (none unproved) and 689 over ℂ
