@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `1340fb73…`: 6 more Integration rules proved over ℂ with the
+  principal square root (a radicand with a simple zero would take negative
+  real values nearby); 4049 rules, 1761 proved over ℝ (none unproved), 732
+  over ℂ (416 certified).
 - Report `d3321b5c…`: `arith1#root` (index 2) interpreted over ℂ as the
   principal square root off its branch cut (provisional mapping; 380 more
   Integration rules with a complex mapping), 15 Integration rules proved over
