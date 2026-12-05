@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `2927d53f…`: `sec`, `csc`, `sech` and `csch` interpreted over ℂ as
+  in the CMP (reviewed mapping for 123 more Integration rules), 4.5.2.1 #11
+  and #12 proved over ℂ, 8 rules moved from unsupported to unproved over ℂ;
+  4049 rules, 1761 proved over ℝ (none unproved), 711 over ℂ (416
+  certified).
 - Report `d6b812c5…`: 14 corrected variants (Specification V1-R-005g) of
   refuted Integration rules, proved over ℝ (4.7.9 #79 over ℂ as well); 4049
   rules, 1761 proved over ℝ (none unproved), 709 over ℂ (414 certified).
