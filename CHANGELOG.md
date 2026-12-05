@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `d3321b5c…`: `arith1#root` (index 2) interpreted over ℂ as the
+  principal square root off its branch cut (provisional mapping; 380 more
+  Integration rules with a complex mapping), 15 Integration rules proved over
+  ℂ; the Algebra engine is proved sound over ℂ without `sqrt(a^2) ⟶ |a|`;
+  4049 rules, 1761 proved over ℝ (none unproved), 726 over ℂ (416
+  certified).
 - Report `2927d53f…`: `sec`, `csc`, `sech` and `csch` interpreted over ℂ as
   in the CMP (reviewed mapping for 123 more Integration rules), 4.5.2.1 #11
   and #12 proved over ℂ, 8 rules moved from unsupported to unproved over ℂ;
