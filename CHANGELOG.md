@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `66b6307e…` for Lean `38a01a7` covers 4,088 Integration entries,
+  including the quadratic, inverse-angle and tangent families from LP54 and
+  LP55. Among the 37 new entries, 18 have real proofs on an empty domain.
+  Each such entry includes a `vacuous:` finding.
+- Report `a6bc244d…` for Lean `fd1f388` adds RUBI 4.17.3.0 rule 1.2.1.2 #2
+  and its strengthened variant, covering both real and complex coefficients.
 - Report `af53f705…`: 10 more Integration rules proved over ℂ with the
   principal square root (each square root named by a variable, so that
   denominators split into nonzero factors); 4049 rules, 1761 proved over ℝ
