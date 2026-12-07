@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `a0015cb6…` for Lean `ef25cfe` includes six RUBI release integrations and five guarded variants. Of 4,096 Integration entries, 1,800 are certified over ℝ and 419 over ℂ.
 - Report `a0a2fa1d…` for Lean `0d6b94b` lists 4,085 Integration rules and records the three RUBI cells with an unmapped imaginary unit in `not_migrated`. The Julia OSRv1 reader loads the full export.
 - Report `66b6307e…` for Lean `38a01a7` covers 4,088 Integration entries,
   including the quadratic, inverse-angle and tangent families from LP54 and
