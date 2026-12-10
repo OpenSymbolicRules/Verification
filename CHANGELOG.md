@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `6fcec279…` for Lean `372a9ea`: 15 more Integration rules with order
+  conditions proved over ℂ; over ℂ 760 are proved and 1,517 refuted.
 - Report `c60fda5d…` for Lean `684df41`: `relation1#gt` and `relation1#geq`
   are interpreted over ℂ between real values (provisional mapping), and 872
   Integration rules are refuted over ℂ by transporting their real
