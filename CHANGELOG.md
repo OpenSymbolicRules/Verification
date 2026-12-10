@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `208c1ca4…` for Lean `47b4089`: `coth` and `arctanh` are interpreted
+  over ℂ (`coth` as in the CMP, `arctanh` as the principal value off its cuts)
+  and 177 more Integration rules are refuted over ℂ; over ℂ 760 are proved,
+  1,694 refuted and 11 unsupported.
 - Report `6fcec279…` for Lean `372a9ea`: 15 more Integration rules with order
   conditions proved over ℂ; over ℂ 760 are proved and 1,517 refuted.
 - Report `c60fda5d…` for Lean `684df41`: `relation1#gt` and `relation1#geq`
