@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `71e6ba97…`: `arcsin`, `arccos` and `arcsinh` are interpreted over ℂ
+  as their principal values off their branch cuts (provisional), and 127 more
+  Integration rules are refuted over ℂ; over ℂ 760 are proved, 1,821 refuted
+  and 7 unsupported.
 - Report `208c1ca4…` for Lean `47b4089`: `coth` and `arctanh` are interpreted
   over ℂ (`coth` as in the CMP, `arctanh` as the principal value off its cuts)
   and 177 more Integration rules are refuted over ℂ; over ℂ 760 are proved,
