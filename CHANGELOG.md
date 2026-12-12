@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   pinned source declares 4.17.3.0; the v0.1 4.16.1 label is historical.
 
 ### Added
+- Report `0af1472e…` for Lean `807ac35`: 40 more Integration rules are proved
+  over ℂ by instantiating generic real proofs (provisional mappings); over ℂ
+  800 are proved (419 certified), 1,821 refuted, 1,468 unproved and 7
+  unsupported.
 - Report `71e6ba97…`: `arcsin`, `arccos` and `arcsinh` are interpreted over ℂ
   as their principal values off their branch cuts (provisional), and 127 more
   Integration rules are refuted over ℂ; over ℂ 760 are proved, 1,821 refuted
